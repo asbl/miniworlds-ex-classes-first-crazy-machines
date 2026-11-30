@@ -1,20 +1,32 @@
-import levels
+import miniworlds as mw
+from classes.Level1 import Level1
+from classes.Level2 import Level2
+from classes.Level3 import Level3
+from classes.Level4 import Level4
+from classes.Level5 import Level5
+from classes.Level6 import Level6
+from classes.Level7 import Level7
+from classes.Level8 import Level8
+from classes.Level9 import Level9
+from classes.LevelBruno1 import LevelBruno1
+from classes.LevelEnd import LevelEnd
 
 
 class LevelManager:
     def __init__(self):
         """Create all levels in their intended order."""
         self.levels = [
-            levels.Level1(self),
-            levels.Level2(self),
-            levels.Level3(self),
-            levels.Level4(self),
-            levels.Level5(self),
-            levels.Level6(self),
-            levels.Level7(self),
-            levels.Level8(self),
-            levels.LevelBruno1(self),
-            levels.LevelEnd(self),
+            Level1(self),
+            Level2(self),
+            Level3(self),
+            Level4(self),
+            Level5(self),
+            Level6(self),
+            Level7(self),
+            Level8(self),
+            Level9(self),
+            LevelBruno1(self),
+            LevelEnd(self),
         ]
         self.actual_level = 0
 
